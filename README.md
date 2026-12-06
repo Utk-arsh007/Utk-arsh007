@@ -672,6 +672,7 @@ Also organized inter-college competitions in:
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1872-stone-game-viii](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/1872-stone-game-viii) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/2097-valid-arrangement-of-pairs) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/3364-minimum-positive-sum-subarray) |
@@ -814,4 +815,24 @@ Also organized inter-college competitions in:
 |  |
 | ------- |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+## Depth-First Search
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/2097-valid-arrangement-of-pairs) |
+## Graph Theory
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
