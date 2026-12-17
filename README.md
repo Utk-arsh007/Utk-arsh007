@@ -680,6 +680,7 @@ Also organized inter-college competitions in:
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3665-twisted-mirror-path-count](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/3665-twisted-mirror-path-count) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/3876-construct-uniform-parity-array-ii) |
 ## Hash Table
@@ -779,6 +780,7 @@ Also organized inter-college competitions in:
 | ------- |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Two Pointers
 |  |
 | ------- |
