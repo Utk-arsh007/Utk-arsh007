@@ -665,6 +665,7 @@ Also organized inter-college competitions in:
 ## Array
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/0169-majority-element) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1386-cinema-seat-allocation](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/1386-cinema-seat-allocation) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -687,6 +688,7 @@ Also organized inter-college competitions in:
 ## Hash Table
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/0169-majority-element) |
 | [1386-cinema-seat-allocation](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/1386-cinema-seat-allocation) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
@@ -777,6 +779,7 @@ Also organized inter-college competitions in:
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/0169-majority-element) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 ## Enumeration
 |  |
@@ -821,6 +824,7 @@ Also organized inter-college competitions in:
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/0169-majority-element) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 ## Depth-First Search
 |  |
@@ -846,4 +850,12 @@ Also organized inter-college competitions in:
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
