@@ -665,6 +665,7 @@ Also organized inter-college competitions in:
 ## Array
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/0054-spiral-matrix) |
 | [0169-majority-element](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/0169-majority-element) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1386-cinema-seat-allocation](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/1386-cinema-seat-allocation) |
@@ -711,6 +712,7 @@ Also organized inter-college competitions in:
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/0054-spiral-matrix) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/3069-distribute-elements-into-two-arrays-i) |
 ## Math
@@ -823,6 +825,7 @@ Also organized inter-college competitions in:
 ## Matrix
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/0054-spiral-matrix) |
 | [3665-twisted-mirror-path-count](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/3665-twisted-mirror-path-count) |
 ## Sorting
 |  |
