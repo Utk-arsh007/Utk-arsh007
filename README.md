@@ -667,6 +667,7 @@ Also organized inter-college competitions in:
 | ------- |
 | [0054-spiral-matrix](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/0054-spiral-matrix) |
 | [0118-pascals-triangle](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/0119-pascals-triangle-ii) |
 | [0169-majority-element](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/0169-majority-element) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1386-cinema-seat-allocation](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/1386-cinema-seat-allocation) |
@@ -754,6 +755,7 @@ Also organized inter-college competitions in:
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/0032-longest-valid-parentheses) |
 | [0118-pascals-triangle](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/0119-pascals-triangle-ii) |
 | [0678-valid-parenthesis-string](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/0678-valid-parenthesis-string) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Utk-arsh007/Utk-arsh007/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
